@@ -94,7 +94,7 @@
 				"header": [
 					{
 						"key": "Authorization",
-						"value": "Bearer eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICI1WWg0cFN4RkNDTkFNRG80d0lOeXB2QW1yZ3Z4NFplSmcybWVTWkt1Y3k0In0.eyJleHAiOjE3NzA5OTk0NTIsImlhdCI6MTc3MDk5NzY1MiwianRpIjoib25ydHJvOjU1MTgxY2IwLWZkYjgtNTljYi03YTA1LWVjMzRiNTUyZWZkNCIsImlzcyI6Imh0dHA6Ly8xNTQuMzguMTgwLjgwOjgwODAvcmVhbG1zL2dyb3VwM3JlYWxtIiwiYXVkIjoiYWNjb3VudCIsInN1YiI6IjE1MDg0ODg1LTg5ZmYtNDJmYy05YTA0LWY0ZTY1YTNiM2E0YyIsInR5cCI6IkJlYXJlciIsImF6cCI6Imdyb3VwM2FwcCIsInNpZCI6IjAxX1l1aXFCMFI0NmN0eXRyRXVhVVFESSIsImFjciI6IjEiLCJhbGxvd2VkLW9yaWdpbnMiOlsiKiJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiIsImRlZmF1bHQtcm9sZXMtZ3JvdXAzcmVhbG0iXX0sInJlc291cmNlX2FjY2VzcyI6eyJhY2NvdW50Ijp7InJvbGVzIjpbIm1hbmFnZS1hY2NvdW50IiwibWFuYWdlLWFjY291bnQtbGlua3MiLCJ2aWV3LXByb2ZpbGUiXX19LCJzY29wZSI6Im9wZW5pZCBwcm9maWxlIGVtYWlsIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsIm5hbWUiOiJEYXZpZCBKb3N1ZSBNZW5lY2VzIFplbGF5YSIsInByZWZlcnJlZF91c2VybmFtZSI6ImRtZW5lY2VzIiwiZ2l2ZW5fbmFtZSI6IkRhdmlkIEpvc3VlIiwiZmFtaWx5X25hbWUiOiJNZW5lY2VzIFplbGF5YSIsImVtYWlsIjoiZGF2aWRtZW5lY2VzZGptekBnbWFpbC5jb20ifQ.YtkWhoKROkiFuJjwzN0RE5ImaY4zJ6EsWJCTnOGZRASpMUxAWk8KouMC4tXM98SKEjb4Rn46fSDMwIy6ZsFDUHm9XBPQqfc1C80SBHtQYmsHWmD9Rjb1CBJdr0AJ21R7JqjPqgVaO-eUg199kjAdDFwCtTB4NbB44WfggWlCOo_X-hVNwT0sPgxtfhlWOFMZL-BCle8HV6SURivRnEkxLM2Vc_Qv1hKSPwlLLZ9D3WBVap77ob51zspAZmPszJXqnb1zdfM1u4XDTv6E1Co8lHUBYSe0ILEqeThWHvg0AdTe2Gqy9SRIZ6ftcTGh2bxJbjhLm9bxYrCyumVNV_JyVw",
+						"value": "{{tokenType}} {{accessToken}}",
 						"type": "text"
 					}
 				],
@@ -106,13 +106,6 @@
 					"path": [
 						"api",
 						"posts"
-					],
-					"query": [
-						{
-							"key": "",
-							"value": "{{tokenType}} {{accessToken}}",
-							"disabled": true
-						}
 					]
 				}
 			},
